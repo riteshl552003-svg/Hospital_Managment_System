@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Management System",
+  "description": "A high-fidelity desktop application simulator and professional developer blueprint for a Java Swing/MySQL Hospital Management System, featuring complete Java source code, MySQL schemas, MVC layouts, and dynamic simulation workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
